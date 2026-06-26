@@ -1,0 +1,15 @@
+name: logger
+
+on:
+  workflow_call:
+    inputs:
+      msg:
+        required: true
+        type: string
+
+jobs:
+  logger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: log
+        run: echo "${{ inputs.msg }}"
